@@ -49,27 +49,27 @@ export const CARDS = {
     </a>
   ),
   "demo-days": (
-    <a href={"/demo-days"}>
+    <a href={"/ReinforcementLearning"}>
       <div class="card card-4">
-        <p class="card-title">Demo-days</p>
+        <p class="card-title">ReinforcementLearning</p>
         <p class="card-subhead">Issue 006</p>
         <img src="/static/4-illo.png" class="card-illustration-4" />
       </div>
     </a>
   ),
   "demo-months": (
-    <a href={"/demo-months"}>
+    <a href={"/paper"}>
       <div class="card card-2">
-        <p class="card-title">Demo-months</p>
+        <p class="card-title">paper</p>
         <p class="card-subhead">Issue 007</p>
         <img src="/static/2-illo.png" class="card-illustration-2" />
       </div>
     </a>
   ),
   "demo-years": (
-    <a href={"/demo-years"}>
+    <a href={"/projects"}>
       <div class="card card-6">
-        <p class="card-title">Demo-years</p>
+        <p class="card-title">projects</p>
         <p class="card-subhead">Issue 008</p>
         <img src="/static/6-illo.png" class="card-illustration-6" />
       </div>
